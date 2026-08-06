@@ -8,18 +8,18 @@ public class Main {
         int a;
         int b;
         int resultado = 0;
-        int operacion;
+        String operacion;
 
         Calculadora calculadora = new Calculadora();
 
         Scanner entrada = new Scanner(System.in);
         System.out.println("Ingrese la operación:");
-        System.out.println("1-SUMA");
-        System.out.println("2-RESTA");
-        System.out.println("3-MULTIPLICACION");
-        System.out.println("4-DIVISION");
+        System.out.println("SUMA");
+        System.out.println("RESTA");
+        System.out.println("MULTIPLICACION");
+        System.out.println("DIVISION");
 
-        operacion = entrada.nextInt();
+        operacion = entrada.next();
 
         System.out.print("Ingrese valor A:");
         a = entrada.nextInt();
@@ -28,19 +28,19 @@ public class Main {
 
         switch (operacion)
         {
-            case 1:
+            case "SUMA":
                 resultado = calculadora.sumar(a,b);
                 break;
 
-            case 2:
+            case "RESTA":
                 resultado = calculadora.restar(a,b);
                 break;
 
-            case 3:
+            case "MULTIPLICACION":
                 resultado = calculadora.multiplicar(a,b);
                 break;
 
-            case 4:
+            case "DIVISION":
                 resultado = calculadora.dividir(a,b);
                 break;
 
