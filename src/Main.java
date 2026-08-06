@@ -51,11 +51,6 @@ public class Main {
 
         System.out.println("El resultado es:" + resultado);
 
-        System.out.println("String.valueOf: "+ String.valueOf(45) );
-
-        String persona= "Alfredo Leal";
-        System.out.println(persona.substring(8));
-
     }
 
 }
